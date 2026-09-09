@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="minimal-white">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Codex · Agent 的四个组成部分</title>
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" id="theme-link" href="assets/themes/minimal-white.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="tpl-presenter-mode-reveal" data-themes="minimal-white" data-theme-base="assets/themes/">
+<main class="deck" aria-label="Codex 介绍，共八页">
+  <section class="slide" data-title="从聊天到完成任务" data-section="intro">
+    <header class="deck-header"><span class="brand">CODEX <span>/</span> AGENT</span><span>课题组使用分享</span></header>
+    <h1 class="cover-title">Codex<span>从聊天，到完成任务。</span></h1>
+    <p class="cover-lede">进入工作区，读写文件，执行操作。</p>
+    <div class="cover-flow" role="img" aria-label="目标驱动执行，执行产生结果">
+      <div><i data-lucide="target"></i><b>目标</b></div><i class="connector" data-lucide="arrow-right"></i>
+      <div class="tools"><i data-lucide="folder-code"></i><b>执行</b></div><i class="connector" data-lucide="arrow-right"></i>
+      <div><i data-lucide="file-check-2"></i><b>结果</b></div>
+    </div>
+    <div class="takeaway"><strong>把繁琐的中间操作交出去。</strong></div>
+    <footer class="deck-footer"><span class="slide-number" data-current="01" data-total="08"></span></footer>
+    <aside class="notes"><p><strong>约 30 秒。从熟悉的聊天，转向完整任务。</strong>大家已经很熟悉 ChatGPT：提供材料，提出问题，拿到回答。今天我们关注的是，当 AI 能进入工作区时，怎样让它围绕一个目标推进实际工作。</p><p>Codex 可以在授权范围内读写文件、运行程序、检查结果。例如整理一批材料，不只是告诉我们怎么整理，而是执行那些重复的中间步骤，再把结果交给我们。这并不是说聊天产品永远不能使用工具，重点是接入能力后的工作方式。</p><p><strong>先看建议和执行之间的区别。</strong></p></aside>
+  </section>
+
+  <section class="slide" data-title="从建议到操作" data-section="intro">
+    <header class="deck-header"><span class="brand">CODEX <span>/</span> AGENT</span></header>
+    <h2>关键变化：建议可以变成操作</h2>
+    <div class="comparison">
+      <div class="compare-row"><div class="row-name"><i data-lucide="messages-square"></i><b>聊天问答</b></div><div class="sequence"><span>问题</span><i data-lucide="arrow-right"></i><span>建议</span><i data-lucide="arrow-right"></i><strong>人来执行</strong></div></div>
+      <div class="compare-row accent-row"><div class="row-name"><i data-lucide="folder-open"></i><b>工作区 Agent</b></div><div class="sequence"><span>目标</span><i data-lucide="arrow-right"></i><span>读取</span><i data-lucide="arrow-right"></i><span>执行</span><i data-lucide="arrow-right"></i><strong>检查</strong></div><div class="iteration"><i data-lucide="rotate-ccw"></i><span>根据结果继续调整</span></div></div>
+    </div>
+    <div class="takeaway"><strong>人负责目标、授权和验收。</strong></div>
+    <footer class="deck-footer"><span class="slide-number" data-current="02" data-total="08"></span></footer>
+    <aside class="notes"><p><strong>约 30 秒。两条流程，不展开功能清单。</strong>只做问答时，AI 给出建议，我们再复制内容、修改文件、运行程序。接入工作区之后，读取、执行和检查可以连起来，结果还能决定下一步操作。</p><p>这里的区别不是在线与离线，也不是模型运行在云端还是电脑上，而是当前任务有没有工具与工作区权限。聊天产品接上工具，也可以执行操作。使用者依然要确认目标，决定哪些资料可以访问、哪些动作可以执行，并验收最终结果。</p><p><strong>这个连续的工作过程，可以从四个组成部分来理解。</strong></p></aside>
+  </section>
+
+  <section class="slide" data-title="Agent 的四个组成部分" data-section="overview">
+    <header class="deck-header"><span class="brand">CODEX <span>/</span> AGENT</span></header>
+    <h2>Agent 的四个组成部分</h2>
+    <div class="equation" aria-label="Agent = Model + Context + Tools + Skills">
+      <span class="equation-start">Agent =</span>
+      <div class="component model"><i data-lucide="brain"></i><b>Model</b><strong>模型</strong><span>判断与规划</span></div><span class="plus">+</span>
+      <div class="component context"><i data-lucide="files"></i><b>Context</b><strong>上下文</strong><span>目标与当前状态</span></div><span class="plus">+</span>
+      <div class="component tools"><i data-lucide="wrench"></i><b>Tools</b><strong>工具</strong><span>执行操作</span></div><span class="plus">+</span>
+      <div class="component skills"><i data-lucide="book-open-check"></i><b>Skills</b><strong>技能</strong><span>复用成熟流程</span></div>
+    </div>
+    <div class="analogy"><span>类比个人助理</span><div>大脑</div><div>工作背景</div><div>手</div><div>能力</div></div>
+    <div class="takeaway"><strong>四部分协同，推进同一个任务。</strong></div>
+    <footer class="deck-footer"><span class="slide-number" data-current="03" data-total="08"></span></footer>
+    <aside class="notes"><p><strong>约 1 分钟，重点是公式中的四部分。</strong>Model 负责理解和判断；Context 提供目标、材料和当前状态；Tools 让判断变成操作；Skills 提供可复用的流程和资源。</p><p>可以暂时把 Agent 想成个人助理：模型是大脑，上下文是工作背景，工具是手，Skills 是能力。这个比喻只是帮助记忆。能力更准确地说是可调用的专业流程，安装 Skill 并不是重新训练模型。</p><p>这也是一个使用层面的简化框架，并非严格定义，不意味着每个 Agent 都必须安装 Skill。<strong>后面回到四个部分本身，先讲模型如何选择，再讲工具如何执行。</strong></p></aside>
+  </section>
+
+  <section class="slide" data-title="Model：按任务选择" data-section="model">
+    <header class="deck-header"><span class="brand">CODEX <span>/</span> AGENT</span><div class="topic-nav"><span class="active model">Model</span><span>Context</span><span>Tools</span><span>Skills</span></div></header>
+    <h2><span class="model">Model</span>：按任务选择</h2>
+    <div class="model-options">
+      <article><span class="family">GPT-5.6</span><h3>Luna</h3><i data-lucide="copy-check"></i><b>批量轻任务</b></article>
+      <article><span class="family">GPT-5.6</span><h3>Terra</h3><i data-lucide="scale"></i><b>日常均衡</b></article>
+      <article><span class="family">GPT-5.6</span><h3>Sol</h3><i data-lucide="scan-search"></i><b>深入判断</b></article>
+      <article><span class="family">GPT-6</span><h3>Astra</h3><i data-lucide="workflow"></i><b>复杂多步骤</b></article>
+    </div>
+    <p class="model-caveat">按官方定位概括 · 实际可用性以账号为准</p>
+    <div class="takeaway"><strong>模型负责判断，工具负责执行。</strong></div>
+    <footer class="deck-footer"><span class="slide-number" data-current="04" data-total="08"></span></footer>
+    <aside class="notes"><p><strong>约 1 分半，选择依据是任务需求。</strong>我选择 Codex，是因为能力表现、稳定性和付费体验符合自己的需求，这是个人经验，不是竞品排名。</p><p>Luna 面向明确、重复、轻量的工作，如提取字段和格式转换。Terra 用于日常需要推理和工具调用的工作。Sol 适合更深入的判断、复杂修改和文稿打磨。Astra 面向更复杂、跨工具的完整流程。这是官方定位的简化，不是独立测试，也不是保证每项任务都按这个顺序表现。</p><p>模型与推理强度要分开理解，实际选择受账号和客户端影响。来源与日期见 sources.md。<strong>选择模型之后，还需要让它用得上工具。</strong></p></aside>
+  </section>
+
+  <section class="slide" data-title="Tools：把判断变成行动" data-section="tools">
+    <header class="deck-header"><span class="brand">CODEX <span>/</span> AGENT</span><div class="topic-nav"><span>Model</span><span>Context</span><span class="active tools">Tools</span><span>Skills</span></div></header>
+    <h2><span class="tools">Tools</span>：把判断变成行动</h2>
+    <div class="tool-options">
+      <article><i data-lucide="files"></i><h3>文件</h3><b>读写与整理</b></article>
+      <article><i data-lucide="terminal"></i><h3>终端</h3><b>运行程序</b></article>
+      <article><i data-lucide="panels-top-left"></i><h3>浏览器</h3><b>检索与操作</b></article>
+      <article><i data-lucide="plug-zap"></i><h3>软件连接</h3><b>插件 / MCP</b><span class="examples">GitHub · Google Drive</span></article>
+    </div>
+    <div class="tool-rule"><i data-lucide="shield-check"></i><span>按需配置与授权</span></div>
+    <div class="takeaway"><strong>执行结果，成为下一步的上下文。</strong></div>
+    <footer class="deck-footer"><span class="slide-number" data-current="05" data-total="08"></span></footer>
+    <aside class="notes"><p><strong>约 1 分半，只讲四种接触工作的方式。</strong>文件用于读写整理，终端用于运行程序，浏览器用于检索和操作网页，软件连接则把外部服务接进任务。</p><p>笔记、代码、CSV，或者 PDF、Word、幻灯片的处理，依赖环境中的相应工具和库。Python、R 也需要环境支持。网页搜索与浏览器操作不是同一种能力，不同客户端的支持有差别。GitHub 和 Google Drive 是接入示例，不代表默认安装。插件与 MCP 不是同一概念，这里只讲工具接入层面。</p><p>读取、上传和修改都要注意授权，尤其是敏感资料。<strong>工具执行之后得到的结果和报错，会影响接下来的判断，这就进入上下文问题。</strong></p></aside>
+  </section>
+
+  <section class="slide" data-title="Context：让下一步有依据" data-section="context">
+    <header class="deck-header"><span class="brand">CODEX <span>/</span> AGENT</span><div class="topic-nav"><span>Model</span><span class="active context">Context</span><span>Tools</span><span>Skills</span></div></header>
+    <h2><span class="context">Context</span>：让下一步有依据</h2>
+    <div class="feedback-loop" role="img" aria-label="上下文支持模型判断，模型调用工具执行，执行结果返回上下文支持下一步">
+      <div class="loop-node context"><i data-lucide="files"></i><b>Context</b><span>目标 · 材料 · 最新进度</span></div><i class="connector" data-lucide="arrow-right"></i>
+      <div class="loop-node model"><i data-lucide="brain"></i><b>Model</b><span>判断</span></div><i class="connector" data-lucide="arrow-right"></i>
+      <div class="loop-node tools"><i data-lucide="wrench"></i><b>Tools</b><span>执行</span></div>
+      <div class="return-path"><i data-lucide="arrow-up"></i><span>结果与反馈</span><i data-lucide="arrow-down"></i></div>
+    </div>
+    <div class="takeaway context-takeaway"><strong>长对话 <span>≠</span> 清晰状态</strong><p>遗漏目标 · 混淆新旧结论</p></div>
+    <footer class="deck-footer"><span class="slide-number" data-current="06" data-total="08"></span></footer>
+    <aside class="notes"><p><strong>约 1 分钟，沿着回路讲。</strong>上下文给模型提供目标、材料和最新进度，模型据此判断并调用工具。执行结果、报错和新的发现回来，再成为下一步的依据。图里只画出这条工作回路，Skills 则可以为这段过程提供成熟做法。</p><p>比如整理数据时，最初要求不改原始文件，后来发现单位不同，又产生很多调试记录。对话越长，不一定越清楚：早期约束可能被淹没，已经被推翻的方案也可能和新结论混在一起。</p><p>模型能处理更多上下文，也不等于这些问题自动消失。<strong>需要管理的是有效状态，而不是尽可能堆聊天记录。</strong></p></aside>
+  </section>
+
+  <section class="slide" data-title="Context：按问题选择方法" data-section="context">
+    <header class="deck-header"><span class="brand">CODEX <span>/</span> AGENT</span><div class="topic-nav"><span>Model</span><span class="active context">Context</span><span>Tools</span><span>Skills</span></div></header>
+    <h2><span class="context">Context</span>：按问题选择方法</h2>
+    <div class="management-list">
+      <article><span>对话长</span><i data-lucide="arrow-right"></i><b>压缩</b><p>关键摘要</p></article>
+      <article><span>长任务</span><i data-lucide="arrow-right"></i><b>落盘</b><p>planning-with-files</p></article>
+      <article><span>换任务</span><i data-lucide="arrow-right"></i><b>交接</b><p>handoff</p></article>
+      <article><span>独立子题</span><i data-lucide="arrow-right"></i><b>拆分</b><p>subagents / agent team</p></article>
+    </div>
+    <div class="takeaway"><strong>重要状态写下来，继续工作时读回来。</strong></div>
+    <footer class="deck-footer"><span class="slide-number" data-current="07" data-total="08"></span></footer>
+    <aside class="notes"><p><strong>约 2 分钟，讲清对应关系。</strong>对话变长，用压缩留下目标、约束和结论，但摘要不是无损记忆。任务持续多天，用 planning-with-files 把计划、发现和进度落盘，并持续更新。</p><p>换到新任务继续，用 handoff 交代已完成、未解决、相关文件和下一步，新任务仍需要读这些材料。子问题相互独立时，用子 agent 分别探索，再由主 agent 汇总检查。上下文隔离不等于文件隔离，并行修改仍可能冲突。</p><p>这些方法可以组合，短任务不必全套使用。长期规则可以放在 AGENTS.md，临时进度另存。<strong>其中一些方法可以通过通用 Skill 实现，下一页把 Skills 的分类补全。</strong></p></aside>
+  </section>
+
+  <section class="slide" data-title="Skills：复用流程，按需补充" data-section="skills">
+    <header class="deck-header"><span class="brand">CODEX <span>/</span> AGENT</span><div class="topic-nav"><span>Model</span><span>Context</span><span>Tools</span><span class="active skills">Skills</span></div></header>
+    <h2><span class="skills">Skills</span>：复用流程，按需补充</h2>
+    <p class="skill-definition">说明 + 流程 + 配套资源</p>
+    <div class="skills-grid">
+      <article><h3>通用流程</h3><dl><div><dt>find-skills</dt><dd>发现技能</dd></div><div><dt>grilling</dt><dd>澄清需求</dd></div><div><dt>planning-with-files</dt><dd>文件化计划</dd></div><div><dt>handoff</dt><dd>任务交接</dd></div></dl></article>
+      <article><h3>特定功能</h3><dl><div><dt>Nature 系列</dt><dd>科研工作</dd></div><div><dt>Cowart</dt><dd>画布与图像</dd></div><div><dt>html-ppt</dt><dd>演示文稿</dd></div></dl></article>
+    </div>
+    <div class="takeaway"><strong>先用现有能力，再按需安装。</strong></div>
+    <footer class="deck-footer"><span class="slide-number" data-current="08" data-total="08"></span></footer>
+    <aside class="notes"><p><strong>约 2 分钟。Skill 把成熟说明与流程交给模型参考，有时带脚本、素材和其他资源。</strong>它不是重新训练模型，也不是每个任务都需要安装才能完成。</p><p>通用流程类跨任务复用：find-skills 找技能，grilling 澄清需求，planning-with-files 做文件化记录，handoff 交接。特定功能类按实际需要选择，比如 Nature 系列用于科研工作，Cowart 用于画布与图像，html-ppt 制作演示文稿。它们是例子，不是必装清单。</p><p>热度帮助发现，但来源、维护、权限和匹配程度更重要。<strong>回到四部分：模型判断、工具执行、上下文持续支持、Skills 复用流程。</strong>理解这些之后，我们进入实景演示。</p></aside>
+  </section>
+</main>
+<nav class="presentation-controls" aria-label="演示控制">
+  <button type="button" data-key="ArrowLeft" title="上一页（左方向键）" aria-label="上一页"><i data-lucide="chevron-left"></i></button>
+  <button type="button" data-key="ArrowRight" title="下一页（右方向键）" aria-label="下一页"><i data-lucide="chevron-right"></i></button>
+  <button type="button" data-key="o" title="幻灯片总览（O）" aria-label="幻灯片总览"><i data-lucide="layout-grid"></i></button>
+  <button type="button" data-key="s" title="演讲者视图（S）" aria-label="演讲者视图"><i data-lucide="presentation"></i></button>
+  <button type="button" data-key="f" title="全屏（F）" aria-label="全屏"><i data-lucide="maximize"></i></button>
+</nav>
+<script src="assets/lucide.min.js"></script>
+<script src="presentation.js"></script>
+<script src="assets/runtime.js"></script>
+</body>
+</html>
