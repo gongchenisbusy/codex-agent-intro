@@ -1,0 +1,1513 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>《AI赋能，化学育新》项目学术论文重写与发表计划</title>
+<meta name="description" content="《AI赋能，化学育新》项目学术论文重写与发表计划 · 18 节完整原文">
+<meta name="theme-color" content="#f9f8f3">
+<meta name="robots" content="noindex, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="《AI赋能，化学育新》项目学术论文重写与发表计划">
+<meta property="og:description" content="完整原文 · 18 节 · 20 张表">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e30;--shade:#516566;--hair:#d5dfd9;--paper:#f9f8f3;--jade:#09665b;--warm:#ac502d;--serif:'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',serif;--bar:62px;--read:17px;scroll-padding-top:calc(var(--bar) + 18px)}
+body{margin:0;background:var(--paper);font:16px/1.8 system-ui,'PingFang SC','Microsoft Yahei',sans-serif;color:var(--ink);-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+a{color:var(--jade);text-underline-offset:.24em;text-decoration-thickness:1px}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{cursor:pointer;font:inherit;color:inherit;border:0;background:transparent;padding:0}
+a:focus-visible,button:focus-visible{outline:2px solid var(--jade);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+button svg,.brand svg{width:21px;height:21px;flex-shrink:0}
+.bar{position:sticky;top:0;z-index:8;background:var(--paper);border-bottom:1px solid var(--hair);height:var(--bar)}
+.topline{height:100%;max-width:1210px;margin:auto;padding:0 42px;display:flex;align-items:center;justify-content:space-between}
+.brand,.actions,.menu,.close,.control{display:flex;align-items:center;gap:9px}
+.brand{text-decoration:none;font-size:15px;font-weight:650;letter-spacing:.06em;color:var(--ink)}
+.brand svg{width:27px;height:27px;color:var(--jade)}
+.actions{gap:1px}.control,.close{height:40px;min-width:40px;justify-content:center;border-radius:8px;font-family:Georgia,serif;font-size:19px}.control:first-of-type{font-size:16px}
+.control:hover,.close:hover,.menu:hover{background:#e5efeb}
+.menu,.close,.shade{display:none}
+.progress{position:absolute;bottom:-1px;width:100%;height:2px;background:var(--jade);transform-origin:left;transform:scaleX(0)}
+.percent{font-variant-numeric:tabular-nums;font-size:13px;color:#46615d;padding-right:14px;margin-right:4px;border-right:1px solid var(--hair)}
+.layout{max-width:1210px;margin:auto;display:grid;grid-template-columns:237px minmax(0,1fr);gap:clamp(36px,5vw,78px);padding:0 42px}
+aside{position:sticky;align-self:start;top:var(--bar);height:calc(100vh - var(--bar));height:calc(100dvh - var(--bar));padding:35px 0 18px;display:flex;flex-direction:column}
+.navhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--hair);font-size:15px;padding:0 2px 12px;font-weight:700}
+.navhead span{color:var(--shade);font-weight:400;font-size:13px}
+nav{overflow-y:auto;padding:10px 0;scrollbar-width:thin;scrollbar-color:#d7ddd8 transparent}
+nav a{display:flex;align-items:baseline;gap:12px;padding:8px;line-height:1.48;border-radius:6px;font-size:14px;color:#435a59;text-decoration:none}
+nav a i{color:#788988;font:normal 13px Georgia,serif;letter-spacing:.04em;flex:0 0 18px}
+nav a:hover{color:var(--jade)}
+nav a[aria-current]{background:#e1ede8;color:var(--jade);font-weight:650}
+nav a[aria-current] i{color:var(--jade)}
+main{min-width:0;padding:34px 0 80px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:200px;padding:32px 25% 32px 34px;background:linear-gradient(120deg,#e5f0ea,#edf1e6);border-radius:16px;border:1px solid #d8e5da}
+.art{position:absolute;right:-20px;top:50%;height:115%;width:35%;transform:translateY(-50%);z-index:-1;color:#237768}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--jade);font-weight:500;font-size:13px;letter-spacing:.07em;line-height:1.45}
+.eyebrow:before{content:"";width:24px;height:2px;background:var(--warm)}
+h1{font:bold clamp(28px,2.72vw,37px)/1.5 var(--serif);margin:18px 0 0;letter-spacing:.01em;color:#143b37}
+h1 span{display:block;margin-left:-.49em}
+article{font-size:var(--read);line-height:1.94;overflow-wrap:anywhere}
+section{padding:42px 0 26px}
+section+section{border-top:1px solid var(--hair)}
+h2,h3,h4{line-height:1.53;color:#183d39;text-wrap:pretty}
+h2{font-family:var(--serif);font-size:1.51em;margin:0 0 .84em;letter-spacing:.01em}
+h2 span{color:var(--warm)}
+h3{font-size:1.186em;margin:1.74em 0 .6em}
+h4{font-size:1em;color:var(--jade);margin:1.5em 0 .5em}
+p{margin:.82em 0}
+strong{color:#114f47;font-weight:680}
+ul,ol{padding-left:1.55em;margin:.7em 0}
+li{padding-left:.15em;margin:.22em 0}
+li::marker{color:var(--jade);font-weight:bold}
+figure{margin:1.3em 0 1.6em;border:1px solid #ccdcd6;border-radius:10px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:.90em;line-height:1.72;table-layout:fixed;background:#fffffc}
+th,td{text-align:left;vertical-align:top;padding:12px 14px}
+th{background:#e1eee8;color:#1a5148;font-weight:650}
+td{border-top:1px solid #dde6df}
+td:first-child{font-weight:550}
+tbody tr:nth-child(even){background:#f4f7f3}
+.c2 th:first-child{width:33%}.c3 th:first-child{width:25%}.c3 th:nth-child(2){width:45%}.c4 th:first-child{width:17%}
+.c3 th.numerical{width:19%}
+pre{margin:1.3em 0;white-space:pre;overflow-x:auto;background:#edf2ed;padding:20px;border-radius:10px;line-height:1.85;font:normal .88em/1.85 'SFMono-Regular',Consolas,monospace;color:#1b4945}
+code{font:inherit}pre.flow{text-align:center;white-space:pre-line;font-family:inherit;font-size:.94em}
+#s17 ul{padding:0;list-style:none}
+#s17 li{padding:.45em .1em;border-bottom:1px solid var(--hair)}
+#s17 li span{color:var(--jade);font-family:monospace}
+#s18 p:last-child{background:#e5efe9;border-radius:10px;padding:18px 22px;font-size:.94em}
+footer{display:flex;align-items:center;justify-content:space-between;padding-top:1em;border-top:1px solid var(--hair);color:var(--shade);font-size:14px}
+.toast{position:fixed;color:white;background:#10463f;bottom:42px;left:50%;transform:translateX(-50%);font-size:14px;padding:9px 16px;border-radius:10px;z-index:11;max-width:92vw;text-align:center;pointer-events:none}
+.toast:empty{display:none}
+@media(max-width:940px){
+:root{--bar:56px}.layout{display:block;max-width:815px;padding:0 28px}.topline{max-width:815px;padding:0 28px}
+main{padding-top:22px}.menu{display:flex;font-weight:600;gap:7px;color:var(--jade);font-size:16px;min-height:42px}.brand{display:none}.close{display:flex}.navhead span{margin-left:auto;margin-right:10px}
+aside{display:none;position:fixed;top:0;left:0;z-index:10;width:min(85vw,340px);height:100vh;height:100dvh;padding:14px 14px max(14px,env(safe-area-inset-bottom));background:var(--paper)}
+.open aside{display:flex}.open .shade{display:block;background:#112f2e64;position:fixed;inset:0;z-index:9}
+.open{overflow:hidden}nav a{font-size:16px;padding:11px}nav{overscroll-behavior:contain}
+.hero{padding:27px 24% 28px 27px;min-height:0}
+}
+@media(max-width:640px){
+:root{--read:16.5px}.layout{padding:0 18px}.topline{padding:0 14px 0 19px}.actions{gap:0}.percent{padding-right:10px}
+main{padding:17px 0 48px}.hero{padding:24px 17px 26px;border-radius:12px}.art{width:38%;height:80%;top:20%;right:-3%;opacity:.48}
+.eyebrow{font-size:12px;gap:9px}.eyebrow:before{width:16px}
+h1{font-size:clamp(19px,5.62vw,31px);line-height:1.6;margin-top:22px}article{line-height:1.88}h2{font-size:1.32em;line-height:1.55}h3{font-size:1.12em}
+section{padding:29px 0 20px}.print{display:none}
+p{margin:.87em 0}pre{font-size:.83em;padding:14px}
+table{font-size:.9em}th,td{padding:10px 9px}.c2 th:first-child{width:36%}
+.c3,.c4,.c3 tbody,.c4 tbody,.c3 tr,.c4 tr,.c3 td,.c4 td{display:block;width:100%}
+.c3 thead,.c4 thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+:is(.c3,.c4) tr{padding:10px 13px 11px}
+:is(.c3,.c4) tr+tr{border-top:1px solid var(--hair)}
+:is(.c3,.c4) td{padding:4px 0;display:grid;grid-template-columns:27% minmax(0,1fr);border:none;text-align:left!important;gap:10px}
+:is(.c3,.c4) td:before{content:attr(data-key);line-height:1.65;font-size:.92em;font-weight:400;color:#576e6b}
+:is(.c3,.c4) td:first-child{font-weight:650;color:var(--jade)}
+}
+@media print{
+body{background:white}.layout{display:block;padding:0}.bar,aside,footer,.toast,.art{display:none!important}
+main{padding:0}article{font-size:10.5pt}.hero{padding:0 0 14px;background:none;border:none;min-height:0}h1{font-size:20pt}h2,h3,h4{break-after:avoid}figure{overflow:visible;border:none}tr{break-inside:avoid}th,td{border:1px solid #ccc;padding:6px}section{padding:14px 0}
+}
+</style></head><body id="top">
+<header class="bar"><div class="topline">
+<a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9 15 3l11 6v13l-11 6-11-6zM8 11l7-4m7 5v8M8 20l7 4"/><circle cx="26" cy="9" r="4" fill="#f9f8f3"/></svg>化学教育研究</a>
+<button class="menu" aria-controls="navsheet" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>目录</button>
+<div class="actions"><span class="percent">0%</span>
+<button class="control" id="less" aria-label="减小字号" title="减小字号">A−</button>
+<button class="control" id="more" aria-label="增大字号" title="增大字号">A+</button>
+<button class="control print" aria-label="打印" title="打印"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 12h2"/></svg></button>
+<button class="control" aria-label="分享页面" title="分享页面" id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V2m-5 5 5-5 5 5M6 10H4v11h16V10h-2"/></svg></button>
+</div></div><div class="progress"></div></header>
+<div class="layout"><div class="shade"></div><aside id="navsheet" aria-label="章节导航">
+<div class="navhead">全文目录<span>18 节</span><button class="close" aria-label="关闭目录"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><nav><a href="#s1" title="一、总体判断：建议保留研究基础，重新撰写论文"><i>01</i>总体判断</a><a href="#s2" title="二、论文发表目标与期刊定位"><i>02</i>发表目标与期刊定位</a><a href="#s3" title="三、重新确定论文的研究方向"><i>03</i>论文研究方向</a><a href="#s4" title="四、重新设计研究问题与理论框架"><i>04</i>研究问题与理论框架</a><a href="#s5" title="五、数据基础重建计划"><i>05</i>数据基础重建</a><a href="#s6" title="六、统计分析方法计划"><i>06</i>统计分析方法</a><a href="#s7" title="七、重点挖掘具有发表价值的原创发现"><i>07</i>原创发现的挖掘</a><a href="#s8" title="八、外部数据、网络资料与参考文献扩充计划"><i>08</i>外部资料与参考文献</a><a href="#s9" title="九、开放性问题的定性研究计划"><i>09</i>开放性问题的定性研究</a><a href="#s10" title="十、论文图表重新绘制计划"><i>10</i>论文图表重新绘制</a><a href="#s11" title="十一、化学学科特色与教学实践设计"><i>11</i>学科特色与教学实践</a><a href="#s12" title="十二、是否需要补充新的原创研究数据？"><i>12</i>补充原创研究数据</a><a href="#s13" title="十三、正式论文结构与字数分配"><i>13</i>论文结构与字数分配</a><a href="#s14" title="十四、语言与学术写作质量控制"><i>14</i>语言与学术写作</a><a href="#s15" title="十五、正式工作的执行阶段"><i>15</i>正式工作的执行阶段</a><a href="#s16" title="十六、最终计划交付的文件"><i>16</i>最终交付文件</a><a href="#s17" title="十七、最终质量验收标准"><i>17</i>质量验收标准</a><a href="#s18" title="十八、我的最终建议"><i>18</i>最终建议</a></nav>
+</aside><main>
+<div class="hero">
+<svg class="art" aria-hidden="true" viewBox="0 0 245 230" fill="none" stroke="currentColor">
+<g stroke-dasharray="2 5" opacity=".4"><circle cx="142" cy="113" r="103"/><circle cx="142" cy="113" r="80"/><path d="M1 113h244M142 0v230"/></g>
+<g transform="translate(8 4) rotate(12 128 110)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+<path d="m65 94 38-22 38 22v44l-38 22-38-22zM74 99l29-17m29 18v33m-58 0 29 17M141 94l38-22 38 22v44l-38 22-38-22M151 99l28-17m29 18v33m-57 0 28 17M65 94 32 75m32 63-32 19M179 72V34m38 104 27 16M103 160v35"/>
+<g fill="#e8efe6"><circle cx="65" cy="94" r="4"/><circle cx="141" cy="138" r="4"/><circle cx="179" cy="34" r="7"/><circle cx="32" cy="157" r="6"/><circle cx="103" cy="195" r="5"/></g>
+<circle cx="32" cy="75" r="6" fill="#b05b37" stroke="#b05b37"/><circle cx="217" cy="138" r="5" fill="#237768"/></g>
+</svg>
+<div class="eyebrow">计划原文　/　共 18 节</div>
+<h1><span>《AI赋能，化学育新》</span>项目学术论文重写与发表计划</h1>
+</div><article><section id="s1"><h2><span>一、</span>总体判断：建议保留研究基础，重新撰写论文</h2><p>经过前面对两份论文初稿、项目申报书、原始问卷以及698份调查数据的分析，我建议采取<strong>保留研究基础、重新设计研究逻辑、重新开展数据分析、重新撰写全文</strong>的方案。</p>
+<p>现有论文中的部分研究思路值得保留，但如果目标是正式发表于中文学术期刊，仅在原稿上修改和扩写，容易受到原有研究框架的限制。</p>
+<p>尤其是目前的理论模型、统计分析方法和部分研究结论之间，还存在证据不充分的问题。</p>
+<p>建议将现有材料按照以下方式处理。</p>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>现有材料</th>
+<th>处理方案</th>
+<th>保留程度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="现有材料"><div>项目申报书</div></td>
+<td data-key="处理方案"><div>保留研究背景、项目目标、实践方向</div></td>
+<td data-key="保留程度"><div>高</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>原始问卷</div></td>
+<td data-key="处理方案"><div>保留实际调查内容，重新界定测量变量</div></td>
+<td data-key="保留程度"><div>高</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>698份原始数据</div></td>
+<td data-key="处理方案"><div>重新清洗、统计、分析和验证</div></td>
+<td data-key="保留程度"><div>高</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>原论文研究思路</div></td>
+<td data-key="处理方案"><div>保留有研究价值的问题，重新构建逻辑</div></td>
+<td data-key="保留程度"><div>中</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>工具—能力—思维三层模型</div></td>
+<td data-key="处理方案"><div>保留概念，重新论证其理论基础及适用范围</div></td>
+<td data-key="保留程度"><div>中</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>现有文献综述</div></td>
+<td data-key="处理方案"><div>重新检索、阅读、组织和撰写</div></td>
+<td data-key="保留程度"><div>低</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>原有数据分析</div></td>
+<td data-key="处理方案"><div>全部重新计算</div></td>
+<td data-key="保留程度"><div>低</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>原有图表</div></td>
+<td data-key="处理方案"><div>根据原始数据重新绘制</div></td>
+<td data-key="保留程度"><div>低</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>原有论文正文</div></td>
+<td data-key="处理方案"><div>作为参考资料，重新编写</div></td>
+<td data-key="保留程度"><div>低</div></td>
+</tr>
+<tr>
+<td data-key="现有材料"><div>各版本AI分析报告</div></td>
+<td data-key="处理方案"><div>用于寻找研究线索和交叉核对</div></td>
+<td data-key="保留程度"><div>辅助</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>最终目标是形成一篇<strong>研究问题明确、具有学科特色、数据真实可靠、统计方法规范、理论与实践相互支撑的化学教育实证研究论文</strong>。</p>
+</section>
+<section id="s2"><h2><span>二、</span>论文发表目标与期刊定位</h2><h3>2.1 建议的期刊方向</h3>
+<p>根据研究主题，优先考虑化学教育、高等教育教学改革、教育技术应用三个方向。</p>
+<figure><table class="c4">
+<thead>
+<tr>
+<th>优先级</th>
+<th>候选期刊</th>
+<th>主要匹配方向</th>
+<th>当前需要加强的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="优先级"><div>第一梯队</div></td>
+<td data-key="候选期刊"><div>《大学化学》</div></td>
+<td data-key="主要匹配方向"><div>高校化学教学改革、AI赋能化学教育</div></td>
+<td data-key="当前需要加强的内容"><div>化学学科特色、教学实践</div></td>
+</tr>
+<tr>
+<td data-key="优先级"><div>第一梯队</div></td>
+<td data-key="候选期刊"><div>《化学教育（中英文）》</div></td>
+<td data-key="主要匹配方向"><div>化学教育实证研究、调查研究、信息技术应用</div></td>
+<td data-key="当前需要加强的内容"><div>研究方法、统计分析、教育理论</div></td>
+</tr>
+<tr>
+<td data-key="优先级"><div>第二梯队</div></td>
+<td data-key="候选期刊"><div>《化学教学》</div></td>
+<td data-key="主要匹配方向"><div>化学教学研究与创新</div></td>
+<td data-key="当前需要加强的内容"><div>具体教学场景与教学设计</div></td>
+</tr>
+<tr>
+<td data-key="优先级"><div>第二梯队</div></td>
+<td data-key="候选期刊"><div>《高等理科教育》</div></td>
+<td data-key="主要匹配方向"><div>高等理科人才培养、教学改革</div></td>
+<td data-key="当前需要加强的内容"><div>育人机制、理论贡献</div></td>
+</tr>
+<tr>
+<td data-key="优先级"><div>拓展方向</div></td>
+<td data-key="候选期刊"><div>《现代教育技术》</div></td>
+<td data-key="主要匹配方向"><div>人工智能教育应用、人机协同学习</div></td>
+<td data-key="当前需要加强的内容"><div>理论深度、实证设计、技术与教育融合</div></td>
+</tr>
+<tr>
+<td data-key="优先级"><div>拓展方向</div></td>
+<td data-key="候选期刊"><div>《中国大学教学》</div></td>
+<td data-key="主要匹配方向"><div>高校人才培养与教学改革</div></td>
+<td data-key="当前需要加强的内容"><div>实践成果、推广价值、改革经验</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>以上是候选期刊范围，属于初步选刊建议，尚未对各刊近期同类论文进行系统比较。</p>
+<p>我建议首先以**《大学化学》和《化学教育（中英文）》作为主要对标期刊**，正式开展工作后再确定首投顺序。</p>
+<p>《大学化学》的官方栏目介绍明确强调，教学研究与改革类文章应当以问题为导向，具有创新性和实践基础，避免空泛议论和设想。这意味着现有问卷研究需要进一步突出化学教育中的具体问题。<a rel="noopener noreferrer" target="_blank" href="https://www.dxhx.pku.edu.cn/CN/column/column23.shtml">《大学化学》刊物介绍</a></p>
+<h3>2.2 正式选刊阶段的工作</h3>
+<p>正式重写前，计划抽取候选期刊近三年发表的 <strong>20—30篇高度相关论文</strong>，建立对标分析表。</p>
+<p>重点分析：</p>
+<ul>
+<li>研究主题和选题方式；</li>
+<li>调查对象与样本规模；</li>
+<li>文章整体篇幅；</li>
+<li>研究问题的提出方式；</li>
+<li>统计方法与理论框架；</li>
+<li>图表数量及绘制规范；</li>
+<li>参考文献数量及中英文比例；</li>
+<li>教学实践材料的丰富程度；</li>
+<li>论文摘要和结论的写作特点。</li>
+</ul>
+<p>根据实际发表文章的情况，确定本文的写作标准。</p>
+<h3>2.3 论文字数及基本规格</h3>
+<p>暂定以下目标。</p>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>项目</th>
+<th>计划标准</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="项目"><div>论文类型</div></td>
+<td data-key="计划标准"><div>化学教育实证研究论文</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>正文篇幅</div></td>
+<td data-key="计划标准"><div>14,000—16,000字</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>目标篇幅</div></td>
+<td data-key="计划标准"><div>约15,000字，不含参考文献列表</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>中文摘要</div></td>
+<td data-key="计划标准"><div>300—450字</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>英文摘要</div></td>
+<td data-key="计划标准"><div>与中文摘要信息一致，独立进行学术化翻译</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>关键词</div></td>
+<td data-key="计划标准"><div>5—7个</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>正式参考文献</div></td>
+<td data-key="计划标准"><div>暂定35—50篇</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>图</div></td>
+<td data-key="计划标准"><div>5—7幅</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>表</div></td>
+<td data-key="计划标准"><div>6—9张</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>补充材料</div></td>
+<td data-key="计划标准"><div>正式问卷、变量说明、补充分析结果等</div></td>
+</tr>
+<tr>
+<td data-key="项目"><div>交付格式</div></td>
+<td data-key="计划标准"><div>Word可编辑稿及配套数据分析文件</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>需要特别说明，<strong>约1.5万字作为完整研究稿的目标篇幅</strong>。目前尚未确认候选期刊均接受这一长度。若最终目标期刊对篇幅有明确限制，将保留完整研究稿，同时制作符合投稿要求的精简版本。</p>
+<p>参考文献数量也会以同类已发表论文为依据进行调整。</p>
+</section>
+<section id="s3"><h2><span>三、</span>重新确定论文的研究方向</h2><h3>3.1 建议保留的核心研究价值</h3>
+<p>现有材料中，我认为最有潜力的研究发现有四项。</p>
+<ol>
+<li>化学相关专业学生使用AI的普及程度较高。</li>
+<li>AI在不同学习与科研任务中的应用呈现明显差异。</li>
+<li>学生对具体科研任务的使用经历与其对学术探索的自我判断存在差异。</li>
+<li>学生对化学专业化AI工具、信息可靠性和教学支持有明确需求。</li>
+</ol>
+<p>这四项发现可以构成新论文的研究基础。</p>
+<p>相比单纯讨论AI技术能够为化学教育带来哪些改变，我更希望本文回答一个具有实证价值的问题：</p>
+<p><strong>在AI工具已经广泛进入化学专业学生学习和科研活动的背景下，学生如何使用这些工具，哪些应用需求尚未得到满足，高校应该如何设计具有化学学科特色的教育支持体系？</strong></p>
+<h3>3.2 暂拟论文题目</h3>
+<p>我建议保留三个方向，待文献研究和重新统计完成后确定最终标题。</p>
+<h4>方案A：实证研究型（优先推荐）</h4>
+<p><strong>《从课程答疑到学术探索：化学及相关专业学生人工智能应用特征与教育支持需求研究》</strong></p>
+<p>副标题可考虑：</p>
+<p>——基于698份问卷的实证分析</p>
+<p>优点是研究对象明确，学科范围清晰，与现有数据的匹配度较高。</p>
+<h4>方案B：学科教育研究型</h4>
+<p><strong>《人工智能融入高校化学教育的应用特征、现实困境与育人路径研究》</strong></p>
+<p>适合进一步强化教育理论和应用路径设计，兼顾原始项目申报书的研究目标。</p>
+<h4>方案C：理论与实践结合型</h4>
+<p><strong>《从效率工具到认知伙伴：生成式人工智能赋能化学学科育人的机制与实践》</strong></p>
+<p>这一标题保留了原始论文的辨识度，但对实证证据要求更高。如果后续能够取得真实的教学活动、学生访谈、学习表现或教学干预数据，可以考虑采用。</p>
+<p><strong>目前暂以方案A作为工作方向，不提前锁定最终标题。</strong></p>
+<p>此外，正式问卷涉及通用AI、科研AI工具和专业数据库，因此是否将研究对象严格限定为“生成式人工智能”，还需要结合问卷实际测量范围进行判断。</p>
+</section>
+<section id="s4"><h2><span>四、</span>重新设计研究问题与理论框架</h2><h3>4.1 拟设置四个研究问题</h3>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>研究问题</th>
+<th>研究内容</th>
+<th>对应数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="研究问题"><div>RQ1</div></td>
+<td data-key="研究内容"><div>化学相关专业学生使用AI的基本情况及任务分布具有哪些特征？</div></td>
+<td data-key="对应数据"><div>第1—7题</div></td>
+</tr>
+<tr>
+<td data-key="研究问题"><div>RQ2</div></td>
+<td data-key="研究内容"><div>不同学历、专业方向及AI使用经验的学生，在学习和科研应用方面存在哪些差异？</div></td>
+<td data-key="对应数据"><div>第1—9题</div></td>
+</tr>
+<tr>
+<td data-key="研究问题"><div>RQ3</div></td>
+<td data-key="研究内容"><div>具体科研任务中的AI使用、学术探索经历、风险感知与未来影响判断之间存在怎样的关联？</div></td>
+<td data-key="对应数据"><div>第7—10题</div></td>
+</tr>
+<tr>
+<td data-key="研究问题"><div>RQ4</div></td>
+<td data-key="研究内容"><div>学生需要怎样的化学专业化AI教育支持，如何据此设计具有学科特色的育人方案？</div></td>
+<td data-key="对应数据"><div>第8、11—13题及项目申报书</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>所有问题均应当能够找到实际的数据来源或理论依据。</p>
+<h3>4.2 拟研究的理论基础</h3>
+<p>正式检索文献后，重点评估以下理论是否适用于本文。</p>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>理论方向</th>
+<th>可能发挥的作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="理论方向"><div>技术接受模型（TAM）</div></td>
+<td data-key="可能发挥的作用"><div>解释学生对AI实用性及使用价值的判断</div></td>
+</tr>
+<tr>
+<td data-key="理论方向"><div>技术接受与使用整合理论（UTAUT）</div></td>
+<td data-key="可能发挥的作用"><div>分析技术使用与支持条件等因素</div></td>
+</tr>
+<tr>
+<td data-key="理论方向"><div>认知卸载理论（Cognitive Offloading）</div></td>
+<td data-key="可能发挥的作用"><div>讨论AI辅助认知任务时的效率与依赖问题</div></td>
+</tr>
+<tr>
+<td data-key="理论方向"><div>脚手架理论（Scaffolding）</div></td>
+<td data-key="可能发挥的作用"><div>解释AI在学习支持和能力培养中的角色</div></td>
+</tr>
+<tr>
+<td data-key="理论方向"><div>布鲁姆认知目标分类理论</div></td>
+<td data-key="可能发挥的作用"><div>辅助理解不同学习任务的认知要求</div></td>
+</tr>
+<tr>
+<td data-key="理论方向"><div>AI素养相关理论</div></td>
+<td data-key="可能发挥的作用"><div>讨论技术应用、批判性评价及伦理意识</div></td>
+</tr>
+<tr>
+<td data-key="理论方向"><div>人机协同学习理论</div></td>
+<td data-key="可能发挥的作用"><div>支撑化学教育实践方案设计</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>不会将这些理论全部堆入文章。</p>
+<p>计划选择<strong>1个主要理论视角，辅以1—2个相关理论或概念</strong>，形成连贯的研究解释框架。</p>
+<p>尤其需要注意，现有问卷并没有完整测量技术接受模型等理论中的全部变量。因此，相关理论可以用于解释研究发现，但不能在缺少测量依据的情况下宣称完成了理论模型验证。</p>
+<h3>4.3 新论文的研究逻辑</h3>
+<p>初步设计为以下顺序。</p>
+<pre class="flow"><code class="language-text">化学学科的学习及科研特点
+              ↓
+人工智能应用的现实教育问题
+              ↓
+国内外研究进展与尚待解决的问题
+              ↓
+研究问题及分析框架
+              ↓
+原始问卷数据与统计分析
+              ↓
+学习应用、科研应用及教育需求特征
+              ↓
+结合教育理论解释研究发现
+              ↓
+提出化学学科特色育人方案
+              ↓
+研究结论、适用范围与后续验证
+</code></pre>
+<p>文章的理论创新和实践建议将由数据分析结果逐步形成，避免事先设定结论再寻找支持性数据。</p>
+</section>
+<section id="s5"><h2><span>五、</span>数据基础重建计划</h2><p>这是整个重写工作的核心，也是决定论文能否达到发表标准的关键环节。</p>
+<h3>5.1 第一部分：原始数据质量审查</h3>
+<p>将以698份原始问卷为基础，重新建立分析数据库。</p>
+<p>计划检查以下内容。</p>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>检查项目</th>
+<th>具体工作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="检查项目"><div>数据一致性</div></td>
+<td data-key="具体工作"><div>核对三种Excel导出的答卷序号、变量及记录</div></td>
+</tr>
+<tr>
+<td data-key="检查项目"><div>重复答卷</div></td>
+<td data-key="具体工作"><div>检查重复提交、相同答题模式及其他异常情况</div></td>
+</tr>
+<tr>
+<td data-key="检查项目"><div>答题时间</div></td>
+<td data-key="具体工作"><div>分析答题时长分布，识别需要复核的极端记录</div></td>
+</tr>
+<tr>
+<td data-key="检查项目"><div>逻辑一致性</div></td>
+<td data-key="具体工作"><div>检查从未使用AI却报告具体使用经历的情况</div></td>
+</tr>
+<tr>
+<td data-key="检查项目"><div>缺失数据</div></td>
+<td data-key="具体工作"><div>区分漏答、跳题、未选择及不适用</div></td>
+</tr>
+<tr>
+<td data-key="检查项目"><div>专业归属</div></td>
+<td data-key="具体工作"><div>对“其他专业”的文字内容进行重新分类</div></td>
+</tr>
+<tr>
+<td data-key="检查项目"><div>样本来源</div></td>
+<td data-key="具体工作"><div>比较微信、样本服务及其他回收渠道</div></td>
+</tr>
+<tr>
+<td data-key="检查项目"><div>量表质量</div></td>
+<td data-key="具体工作"><div>检查评分分布、同质化作答和异常值</div></td>
+</tr>
+<tr>
+<td data-key="检查项目"><div>开放题质量</div></td>
+<td data-key="具体工作"><div>区分有效意见、无意见和无意义回答</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>正式分析之前，会先制定数据清洗规则并记录每一项处理决定。</p>
+<p>不因某份答卷不支持预期结论而删除，也不会为了提高统计显著性调整样本。</p>
+<h3>5.2 第二部分：建立不同分析样本</h3>
+<p>根据前期审阅发现，计划设置以下分析口径。</p>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>分析样本</th>
+<th class="numerical" style="text-align:right">暂定数量</th>
+<th>主要用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="分析样本"><div>完整调查记录</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>698</div></td>
+<td data-key="主要用途"><div>样本构成、总体态度、培训需求</div></td>
+</tr>
+<tr>
+<td data-key="分析样本"><div>自报AI使用者</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>681</div></td>
+<td data-key="主要用途"><div>学习场景、科研任务、应用体验</div></td>
+</tr>
+<tr>
+<td data-key="分析样本"><div>微信渠道样本</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>378</div></td>
+<td data-key="主要用途"><div>渠道比较与敏感性分析</div></td>
+</tr>
+<tr>
+<td data-key="分析样本"><div>样本服务渠道</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>310</div></td>
+<td data-key="主要用途"><div>渠道比较与敏感性分析</div></td>
+</tr>
+<tr>
+<td data-key="分析样本"><div>其他渠道样本</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>10</div></td>
+<td data-key="主要用途"><div>纳入整体描述</div></td>
+</tr>
+<tr>
+<td data-key="分析样本"><div>开放题有效文本</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>待重新编码</div></td>
+<td data-key="主要用途"><div>定性分析</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>这些数量是基于前期审阅的暂定口径，最终以数据质量复核结果为准。</p>
+<h3>5.3 第三部分：建立变量编码手册</h3>
+<p>为每个分析变量建立清晰定义，包括：</p>
+<ul>
+<li>原始问卷题号；</li>
+<li>原始选项内容；</li>
+<li>变量名称；</li>
+<li>统计变量类型；</li>
+<li>数据编码规则；</li>
+<li>缺失值处理方式；</li>
+<li>分析对象及分母；</li>
+<li>是否允许多个选项；</li>
+<li>可用于何种统计分析；</li>
+<li>变量解释的限制。</li>
+</ul>
+<p>这份编码手册将作为后续全部统计图表和结果解释的依据。</p>
+</section>
+<section id="s6"><h2><span>六、</span>统计分析方法计划</h2><p>现有论文主要采用百分比比较。正式重写时，计划根据研究问题适度增加统计分析深度，同时避免使用不适合现有问卷结构的复杂模型。</p>
+<h3>6.1 基本统计分析</h3>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>分析内容</th>
+<th>拟采用的方法</th>
+<th>预期结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="分析内容"><div>样本基本特征</div></td>
+<td data-key="拟采用的方法"><div>频数、百分比</div></td>
+<td data-key="预期结果"><div>样本结构表</div></td>
+</tr>
+<tr>
+<td data-key="分析内容"><div>AI使用时长</div></td>
+<td data-key="拟采用的方法"><div>频数分布、交叉分析</div></td>
+<td data-key="预期结果"><div>使用经验分布</div></td>
+</tr>
+<tr>
+<td data-key="分析内容"><div>多选题</div></td>
+<td data-key="拟采用的方法"><div>多重响应分析</div></td>
+<td data-key="预期结果"><div>各任务使用比例</div></td>
+</tr>
+<tr>
+<td data-key="分析内容"><div>学习效果自评</div></td>
+<td data-key="拟采用的方法"><div>均值、标准差、中位数、分布</div></td>
+<td data-key="预期结果"><div>四项评价结果</div></td>
+</tr>
+<tr>
+<td data-key="分析内容"><div>培训需求排序</div></td>
+<td data-key="拟采用的方法"><div>排名分布、首选比例、加权得分</div></td>
+<td data-key="预期结果"><div>培训优先级</div></td>
+</tr>
+<tr>
+<td data-key="分析内容"><div>活动偏好</div></td>
+<td data-key="拟采用的方法"><div>多选统计、偏好重叠分析</div></td>
+<td data-key="预期结果"><div>教育活动需求</div></td>
+</tr>
+</tbody>
+</table></figure>
+<h3>6.2 信度与测量质量分析</h3>
+<p>重点针对第6题的四项评分开展：</p>
+<ul>
+<li>Cronbach's α系数；</li>
+<li>项目间相关性；</li>
+<li>校正后的项目与总分相关；</li>
+<li>删除单项后的信度变化；</li>
+<li>不同样本渠道的内部一致性；</li>
+<li>是否适合构成综合评分的判断。</li>
+</ul>
+<p>前期复核发现，第6题在全部样本中的α为0.816，在681名自报使用者中为0.783，但不同回收渠道的结果存在较大差异。</p>
+<p>因此需要进一步判断其合成得分是否合理。</p>
+<p>整份问卷中的人口统计题、多选题、排序题不会被当作同一个心理量表进行信效度检验。</p>
+<h3>6.3 群体差异分析</h3>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>分析目的</th>
+<th>拟采用方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="分析目的"><div>不同学历群体的使用场景差异</div></td>
+<td data-key="拟采用方法"><div>Pearson卡方检验</div></td>
+</tr>
+<tr>
+<td data-key="分析目的"><div>不同专业方向的使用差异</div></td>
+<td data-key="拟采用方法"><div>卡方检验或适用的精确检验</div></td>
+</tr>
+<tr>
+<td data-key="分析目的"><div>不同使用经验群体的差异</div></td>
+<td data-key="拟采用方法"><div>列联表分析、趋势检验</div></td>
+</tr>
+<tr>
+<td data-key="分析目的"><div>不同群体的学习效果自评差异</div></td>
+<td data-key="拟采用方法"><div>根据数据分布选择方差分析或非参数检验</div></td>
+</tr>
+<tr>
+<td data-key="分析目的"><div>同一受访者四项效果评价比较</div></td>
+<td data-key="拟采用方法"><div>Friedman检验或适合的重复测量方法</div></td>
+</tr>
+<tr>
+<td data-key="分析目的"><div>分类变量之间的关联强度</div></td>
+<td data-key="拟采用方法"><div>Cramér's V等效应量</div></td>
+</tr>
+<tr>
+<td data-key="分析目的"><div>多项比较</div></td>
+<td data-key="拟采用方法"><div>Holm校正或适用的错误发现率控制</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>正式论文中，重要分析将尽量同时报告：</p>
+<ul>
+<li>样本量；</li>
+<li>比例或均值；</li>
+<li>检验统计量；</li>
+<li>p值；</li>
+<li>效应量；</li>
+<li>95%置信区间。</li>
+</ul>
+<p>统计显著性和实际教育意义将分别讨论。</p>
+<h3>6.4 多变量分析</h3>
+<p>如果数据质量及样本分布允许，计划建立一个相对简洁的二元Logistic回归模型。</p>
+<h4>暂定因变量</h4>
+<p>第9题：</p>
+<p><strong>是否使用AI辅助过学术探索。</strong></p>
+<h4>候选解释变量</h4>
+<ul>
+<li>学历阶段；</li>
+<li>性别；</li>
+<li>专业方向；</li>
+<li>AI使用时长；</li>
+<li>问卷回收渠道；</li>
+<li>部分科研任务中的AI使用情况；</li>
+<li>对AI未来影响的判断；</li>
+<li>AI使用过程中遇到的挑战。</li>
+</ul>
+<p>将根据理论关系、样本容量及变量之间的重叠程度，确定最终入模变量。</p>
+<p>重点检查：</p>
+<ul>
+<li>多重共线性；</li>
+<li>稀疏类别；</li>
+<li>参数数量与有效事件数；</li>
+<li>模型稳定性；</li>
+<li>不同变量组合对结论的影响；</li>
+<li>样本来源可能产生的混杂。</li>
+</ul>
+<p>拟报告比值比（OR）、95%置信区间及必要的模型诊断结果。</p>
+<p>这项分析可以帮助回答“哪些因素与AI辅助学术探索经历相关”。</p>
+<p>由于调查属于横截面研究，模型结果不能直接用于判断因果关系。</p>
+<h3>6.5 稳健性与敏感性分析</h3>
+<p>考虑到目前样本来源的特殊性，建议将这一部分作为本文研究质量的重要保障。</p>
+<p>计划比较：</p>
+<ol>
+<li>全部698份记录与681名使用者的分析结果。</li>
+<li>微信渠道与样本服务渠道的分析结果。</li>
+<li>不同专业纳入规则下的分析结果。</li>
+<li>异常答卷保留或排除后的分析结果。</li>
+<li>模型调整回收渠道前后的分析结果。</li>
+</ol>
+<p>如果某项结论在不同样本中明显变化，将如实报告其适用条件。</p>
+<h3>6.6 暂不计划使用的分析方法</h3>
+<p>现阶段不建议直接采用：</p>
+<ul>
+<li>结构方程模型（SEM）；</li>
+<li>中介效应模型；</li>
+<li>调节效应模型；</li>
+<li>完整技术接受模型验证；</li>
+<li>将整份问卷进行探索性因子分析；</li>
+<li>缺乏测量依据的AI能力综合指数。</li>
+</ul>
+<p>是否引入更复杂的研究方法，取决于后续数据质量和研究设计能否支持。</p>
+</section>
+<section id="s7"><h2><span>七、</span>重点挖掘具有发表价值的原创发现</h2><p>正式研究阶段，我建议将以下五个方向作为重点分析任务。</p>
+<p>这些是目前根据已有数据发现的研究线索，仍需进一步验证。</p>
+<h3>方向一：具体科研任务与学术探索认知之间的差异</h3>
+<p>重点分析：</p>
+<ul>
+<li>实验方案设计；</li>
+<li>数据处理；</li>
+<li>科研绘图；</li>
+<li>文献追踪；</li>
+<li>研究方向预测；</li>
+<li>项目申请书撰写。</li>
+</ul>
+<p>结合第7题和第9题，研究学生对科研任务的实际使用情况与自我判断之间的关系。</p>
+<p>这一方向最有希望形成本文区别于普通AI使用情况调查的研究特色。</p>
+<h3>方向二：AI使用经验与风险感知之间的关系</h3>
+<p>初步分析发现，担心AI信息不准确、担心学术不端的学生，存在较高比例的学术探索使用经历。</p>
+<p>后续可以进一步考察：</p>
+<ul>
+<li>使用经验较丰富的学生是否更容易识别AI风险；</li>
+<li>不同科研任务与风险感知之间的关联；</li>
+<li>样本渠道是否影响这一关联；</li>
+<li>风险感知与实际应用是否可能同时增加。</li>
+</ul>
+<h3>方向三：不同培养阶段的AI教育需求差异</h3>
+<p>研究本科生、硕士研究生和博士研究生在以下方面的特点：</p>
+<ul>
+<li>课程学习；</li>
+<li>文献阅读；</li>
+<li>实验与数据分析；</li>
+<li>学术写作；</li>
+<li>学术探索；</li>
+<li>培训形式偏好。</li>
+</ul>
+<p>为后续分层教学设计提供依据。</p>
+<h3>方向四：通用AI与化学专业化工具的需求关系</h3>
+<p>研究学生对于以下培训内容的需求排序及组合。</p>
+<ul>
+<li>通用AI工具；</li>
+<li>化学专业数据库；</li>
+<li>化学专业化AI工具；</li>
+<li>科研绘图及数据处理；</li>
+<li>科学写作；</li>
+<li>科研伦理与规范。</li>
+</ul>
+<p>进一步分析高校应该如何配置基础培训与专业培训。</p>
+<h3>方向五：线上资源与线下实践的组合需求</h3>
+<p>前期数据显示，线上学习平台和实操工作坊具有较高的选择比例。</p>
+<p>可以进一步研究：</p>
+<ul>
+<li>同时选择两种形式的学生占比；</li>
+<li>不同学生群体的活动组合偏好；</li>
+<li>不同回收渠道中相对稳定的需求；</li>
+<li>如何将调查结果转化为项目申报书中的具体活动。</li>
+</ul>
+</section>
+<section id="s8"><h2><span>八、</span>外部数据、网络资料与参考文献扩充计划</h2><p>我认为这个阶段非常有必要。</p>
+<p>现有研究已经具有一定规模的调查数据。后续网络资料应当用于增强理论基础、比较维度和研究解释能力。</p>
+<h3>8.1 网络资料收集范围</h3>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>资料类型</th>
+<th>计划检索来源</th>
+<th>在论文中的作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="资料类型"><div>中文学术论文</div></td>
+<td data-key="计划检索来源"><div>中国知网、万方、期刊官方网站</div></td>
+<td data-key="在论文中的作用"><div>国内研究现状及理论基础</div></td>
+</tr>
+<tr>
+<td data-key="资料类型"><div>英文学术论文</div></td>
+<td data-key="计划检索来源"><div>Web of Science、Scopus、ERIC、Crossref、OpenAlex及出版社官网</div></td>
+<td data-key="在论文中的作用"><div>国际研究进展与实证对比</div></td>
+</tr>
+<tr>
+<td data-key="资料类型"><div>化学教育专业论文</div></td>
+<td data-key="计划检索来源"><div>Journal of Chemical Education、Chemistry Education Research and Practice等</div></td>
+<td data-key="在论文中的作用"><div>化学学科特色研究</div></td>
+</tr>
+<tr>
+<td data-key="资料类型"><div>AI教育政策</div></td>
+<td data-key="计划检索来源"><div>国务院、教育部、中国政府网等</div></td>
+<td data-key="在论文中的作用"><div>研究背景与政策依据</div></td>
+</tr>
+<tr>
+<td data-key="资料类型"><div>国际教育研究报告</div></td>
+<td data-key="计划检索来源"><div>UNESCO、OECD等</div></td>
+<td data-key="在论文中的作用"><div>AI教育、数字素养与伦理背景</div></td>
+</tr>
+<tr>
+<td data-key="资料类型"><div>国内外大学生AI使用调查</div></td>
+<td data-key="计划检索来源"><div>高校、研究机构及公开调查报告</div></td>
+<td data-key="在论文中的作用"><div>横向比较与讨论</div></td>
+</tr>
+<tr>
+<td data-key="资料类型"><div>公开研究数据集</div></td>
+<td data-key="计划检索来源"><div>OSF、Zenodo、Figshare、Dataverse等</div></td>
+<td data-key="在论文中的作用"><div>条件允许时开展独立验证</div></td>
+</tr>
+<tr>
+<td data-key="资料类型"><div>化学专业AI工具资料</div></td>
+<td data-key="计划检索来源"><div>官方技术文档、同行评议论文</div></td>
+<td data-key="在论文中的作用"><div>化学应用案例与实践设计</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>具体数据库的全文访问范围以实际授权和可获取资料为准。</p>
+<h3>8.2 计划重点检索的关键词</h3>
+<h4>中文关键词</h4>
+<ul>
+<li>生成式人工智能与化学教育</li>
+<li>人工智能赋能高校化学教学</li>
+<li>大学生生成式人工智能使用行为</li>
+<li>化学专业学生人工智能素养</li>
+<li>人机协同学习</li>
+<li>生成式人工智能与科研创新</li>
+<li>人工智能辅助实验教学</li>
+<li>人工智能学术伦理</li>
+<li>人工智能使用与批判性思维</li>
+<li>高等教育数字化转型</li>
+</ul>
+<h4>英文关键词</h4>
+<ul>
+<li>Generative AI in chemistry education</li>
+<li>Artificial intelligence in higher chemistry education</li>
+<li>University students' use of generative AI</li>
+<li>AI literacy in higher education</li>
+<li>AI-assisted scientific research</li>
+<li>Human-AI collaborative learning</li>
+<li>Cognitive offloading and generative AI</li>
+<li>Generative AI and critical thinking</li>
+<li>AI-assisted laboratory education</li>
+<li>Academic integrity and generative AI</li>
+</ul>
+<h3>8.3 参考文献筛选规模</h3>
+<p>暂定以下检索与筛选目标，后续根据期刊对标结果调整。</p>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>阶段</th>
+<th class="numerical" style="text-align:right">暂定数量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="阶段"><div>初始检索候选文献</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>150—250篇</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>标题及摘要筛选后</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>80—120篇</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>重点阅读全文</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>50—70篇</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>正式论文引用</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>35—50篇</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>参考文献构成初步计划为：</p>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>文献类别</th>
+<th class="numerical" style="text-align:right">暂定数量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="文献类别"><div>国内化学教育研究</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>8—12篇</div></td>
+</tr>
+<tr>
+<td data-key="文献类别"><div>国际化学教育研究</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>8—12篇</div></td>
+</tr>
+<tr>
+<td data-key="文献类别"><div>人工智能与高等教育研究</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>7—10篇</div></td>
+</tr>
+<tr>
+<td data-key="文献类别"><div>教育理论及AI素养研究</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>5—8篇</div></td>
+</tr>
+<tr>
+<td data-key="文献类别"><div>研究方法及统计方法</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>3—5篇</div></td>
+</tr>
+<tr>
+<td data-key="文献类别"><div>政策及权威研究报告</div></td>
+<td data-key="暂定数量" style="text-align:right"><div>3—5篇</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>研究进展以近五年文献为主，教育理论和经典方法文献不受这一时间范围限制。</p>
+<p>所有引用都要能够追溯到原始来源。</p>
+<h3>8.4 外部数据的使用原则</h3>
+<p>外部数据可以通过三种方式丰富论文。</p>
+<h4>第一种：同类研究结果比较</h4>
+<p>将本次调查中AI使用场景、风险感知和培训需求，与国内外已有研究进行比较。</p>
+<p>比较前核实调查对象、题目设计、统计分母及调查时间是否具有可比性。</p>
+<h4>第二种：公开数据集的独立分析</h4>
+<p>如果能找到变量定义相近、使用许可明确的公开数据集，可以进行独立分析，对部分研究发现开展外部验证。</p>
+<h4>第三种：公开教学实践案例</h4>
+<p>检索高校已经发表的化学教育AI实践案例，为后续教学方案提供参考。</p>
+<p>例如：</p>
+<ul>
+<li>AI辅助分析化学课程；</li>
+<li>AI辅助物理化学教学；</li>
+<li>AI辅助量子化学理解；</li>
+<li>AI辅助化学文献阅读；</li>
+<li>AI生成内容的批判性评价训练。</li>
+</ul>
+<p><strong>不同来源的样本不会直接拼接到原有698份问卷中。</strong> 外部研究数据、本项目调查数据和教学案例将分别标明来源、研究对象及证据用途。</p>
+</section>
+<section id="s9"><h2><span>九、</span>开放性问题的定性研究计划</h2><p>第13题是目前原始数据中尚未充分使用的一部分。</p>
+<p>计划对全部开放性回答重新进行内容分析。</p>
+<h3>9.1 初步编码方向</h3>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>一级主题</th>
+<th>可能包含的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="一级主题"><div>专业知识学习</div></td>
+<td data-key="可能包含的内容"><div>概念讲解、知识关联、个性化答疑</div></td>
+</tr>
+<tr>
+<td data-key="一级主题"><div>实验教学辅助</div></td>
+<td data-key="可能包含的内容"><div>实验原理理解、方案评价、实验现象解释</div></td>
+</tr>
+<tr>
+<td data-key="一级主题"><div>数据处理与分析</div></td>
+<td data-key="可能包含的内容"><div>光谱、色谱、数据可视化</div></td>
+</tr>
+<tr>
+<td data-key="一级主题"><div>文献及科研支持</div></td>
+<td data-key="可能包含的内容"><div>文献阅读、检索、科研写作</div></td>
+</tr>
+<tr>
+<td data-key="一级主题"><div>信息可靠性</div></td>
+<td data-key="可能包含的内容"><div>来源追溯、错误识别、结果核验</div></td>
+</tr>
+<tr>
+<td data-key="一级主题"><div>资源与平台建设</div></td>
+<td data-key="可能包含的内容"><div>免费资源、工具导航、学习资料</div></td>
+</tr>
+<tr>
+<td data-key="一级主题"><div>互动交流</div></td>
+<td data-key="可能包含的内容"><div>师生互动、同伴合作、经验分享</div></td>
+</tr>
+<tr>
+<td data-key="一级主题"><div>学术伦理</div></td>
+<td data-key="可能包含的内容"><div>隐私保护、学术规范、使用边界</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>最终分类将根据实际回答重新调整，允许出现新的主题类别。</p>
+<h3>9.2 分析要求</h3>
+<ul>
+<li>明确无效及无实质建议文本的识别规则。</li>
+<li>保留原始文本与编码结果的对应关系。</li>
+<li>允许一条回答包含多个主题。</li>
+<li>统计各主题出现频次及比例。</li>
+<li>选取具有代表性的匿名原话。</li>
+<li>与定量调查结果相互印证。</li>
+<li>有独立人工编码条件时，开展编码一致性检验。</li>
+</ul>
+<p>不会虚构访谈、学生意见或编码人员。</p>
+<p>如果无法获得第二位独立编码者，将如实说明编码和复核过程。</p>
+</section>
+<section id="s10"><h2><span>十、</span>论文图表重新绘制计划</h2><p>我建议全部重新作图，现有问卷星图表主要作为原始核对资料使用。</p>
+<p>正式论文的图表应当能够直接回答研究问题，并符合学术期刊的印刷和排版要求。</p>
+<h3>10.1 拟绘制的研究图</h3>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>图号</th>
+<th>暂定图名</th>
+<th>拟采用形式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="图号"><div>图1</div></td>
+<td data-key="暂定图名"><div>研究问题与分析框架</div></td>
+<td data-key="拟采用形式"><div>研究框架图</div></td>
+</tr>
+<tr>
+<td data-key="图号"><div>图2</div></td>
+<td data-key="暂定图名"><div>化学专业学生AI学习与科研任务分布</div></td>
+<td data-key="拟采用形式"><div>横向条形图或点图</div></td>
+</tr>
+<tr>
+<td data-key="图号"><div>图3</div></td>
+<td data-key="暂定图名"><div>不同学历阶段学生的AI应用特征</div></td>
+<td data-key="拟采用形式"><div>分组点图或热力图</div></td>
+</tr>
+<tr>
+<td data-key="图号"><div>图4</div></td>
+<td data-key="暂定图名"><div>具体科研任务与学术探索经历的对应关系</div></td>
+<td data-key="拟采用形式"><div>交叉分布图</div></td>
+</tr>
+<tr>
+<td data-key="图号"><div>图5</div></td>
+<td data-key="暂定图名"><div>AI辅助学术探索经历的相关因素</div></td>
+<td data-key="拟采用形式"><div>回归森林图，视模型结果决定</div></td>
+</tr>
+<tr>
+<td data-key="图号"><div>图6</div></td>
+<td data-key="暂定图名"><div>学生AI教育支持需求及群体差异</div></td>
+<td data-key="拟采用形式"><div>分组条形图或点图</div></td>
+</tr>
+<tr>
+<td data-key="图号"><div>图7</div></td>
+<td data-key="暂定图名"><div>化学学科特色AI育人路径设计</div></td>
+<td data-key="拟采用形式"><div>教育实践框架图</div></td>
+</tr>
+</tbody>
+</table></figure>
+<h3>10.2 拟制作的统计表</h3>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>表号</th>
+<th>暂定表名</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="表号"><div>表1</div></td>
+<td data-key="暂定表名"><div>调查问卷结构及主要变量定义</div></td>
+</tr>
+<tr>
+<td data-key="表号"><div>表2</div></td>
+<td data-key="暂定表名"><div>调查样本基本特征</div></td>
+</tr>
+<tr>
+<td data-key="表号"><div>表3</div></td>
+<td data-key="暂定表名"><div>AI辅助专业学习效果自评及测量质量</div></td>
+</tr>
+<tr>
+<td data-key="表号"><div>表4</div></td>
+<td data-key="暂定表名"><div>不同学生群体AI应用场景比较</div></td>
+</tr>
+<tr>
+<td data-key="表号"><div>表5</div></td>
+<td data-key="暂定表名"><div>科研任务、风险感知与学术探索经历的交叉分析</div></td>
+</tr>
+<tr>
+<td data-key="表号"><div>表6</div></td>
+<td data-key="暂定表名"><div>AI辅助学术探索经历的多变量分析</div></td>
+</tr>
+<tr>
+<td data-key="表号"><div>表7</div></td>
+<td data-key="暂定表名"><div>AI工具培训需求与活动形式偏好</div></td>
+</tr>
+<tr>
+<td data-key="表号"><div>表8</div></td>
+<td data-key="暂定表名"><div>开放性建议主题编码及代表性回答</div></td>
+</tr>
+<tr>
+<td data-key="表号"><div>表9</div></td>
+<td data-key="暂定表名"><div>不同样本来源的敏感性分析</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>最终将精简重复内容，部分统计表可以放入补充材料。</p>
+<h3>10.3 图表制作标准</h3>
+<ul>
+<li>直接从清洗后的原始数据生成。</li>
+<li>使用Python或R进行可复现绘图。</li>
+<li>统一中文字体、英文字体、字号和统计符号。</li>
+<li>采用适合学术期刊的低饱和度配色。</li>
+<li>保证黑白打印时仍然能够区分数据。</li>
+<li>根据目标期刊提供矢量图及高分辨率图片。</li>
+<li>所有百分比标明分析对象与统计分母。</li>
+<li>必要时展示置信区间和样本数量。</li>
+<li>统计表采用规范的三线表。</li>
+<li>图表和正文避免大面积重复。</li>
+</ul>
+</section>
+<section id="s11"><h2><span>十一、</span>化学学科特色与教学实践设计</h2><p>这部分是提升论文辨识度的关键。</p>
+<p>如果整篇文章只讨论大学生如何使用AI，其研究对象换成数学、物理、英语等专业，也可能基本成立。</p>
+<p>正式重写时必须突出化学学科独有的认知与实践特点。</p>
+<h3>11.1 重点关注的化学教育特点</h3>
+<ul>
+<li>微观结构与宏观现象之间的联系；</li>
+<li>化学符号、结构式及多重表征；</li>
+<li>实验现象与理论解释；</li>
+<li>光谱、色谱等专业信息解读；</li>
+<li>化学数据的真实性和可追溯性；</li>
+<li>科研证据的分析与验证；</li>
+<li>实验教学中的规范意识。</li>
+</ul>
+<h3>11.2 重新构建三层育人框架</h3>
+<p>原始论文的“工具层—能力层—思维层”具有一定保留价值，可以在重新论证后发展为具体教学支持方案。</p>
+<figure><table class="c4">
+<thead>
+<tr>
+<th>培养层次</th>
+<th>核心目标</th>
+<th>化学教学应用</th>
+<th>评价方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="培养层次"><div>基础工具应用</div></td>
+<td data-key="核心目标"><div>掌握AI工具的基本使用方法</div></td>
+<td data-key="化学教学应用"><div>化学概念学习、文献阅读、知识卡片</div></td>
+<td data-key="评价方式"><div>任务完成度、信息准确率</div></td>
+</tr>
+<tr>
+<td data-key="培养层次"><div>专业能力培养</div></td>
+<td data-key="核心目标"><div>培养专业分析及证据核验能力</div></td>
+<td data-key="化学教学应用"><div>光谱资料解读、化学数据分析、文献核查</div></td>
+<td data-key="评价方式"><div>错误识别率、证据引用准确率</div></td>
+</tr>
+<tr>
+<td data-key="培养层次"><div>高阶思维培养</div></td>
+<td data-key="核心目标"><div>培养批判性思维与独立判断</div></td>
+<td data-key="化学教学应用"><div>科研问题凝练、不同解释比较、论证评价</div></td>
+<td data-key="评价方式"><div>论证质量、反思能力、独立判断表现</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>这一框架目前属于拟提出的教育设计方案。</p>
+<p>除非获得相应的教学干预数据，否则论文不会宣称已经验证了三层递进机制或学生创新能力的提升。</p>
+<h3>11.3 与原项目申报书的结合</h3>
+<p>计划重点对应以下项目成果：</p>
+<ul>
+<li>AI化学全景式知识卡片；</li>
+<li>AI化学科普视频；</li>
+<li>AI辅助科研训练；</li>
+<li>AI主题讲座及工作坊；</li>
+<li>“AI智化未来”微信公众号栏目；</li>
+<li>学术规范与AI信息核验训练。</li>
+</ul>
+<p>每项实践建议将明确对应的调查证据、设计目标、实施方式和评价指标。</p>
+</section>
+<section id="s12"><h2><span>十二、</span>是否需要补充新的原创研究数据？</h2><p>我的建议是分成两个层次。</p>
+<h3>方案一：仅基于已有资料完成实证论文</h3>
+<p>现有698份问卷，经过严谨的数据处理和研究设计，可以用于完成一篇具有实际研究价值的调查论文。</p>
+<p>不需要为了扩大样本量而重复发放相同的问卷。</p>
+<p>这一方案能够独立推进，也是当前的主要计划。</p>
+<h3>方案二：增加小规模补充研究，提高发表竞争力</h3>
+<p>如果项目条件允许，我建议考虑以下三项补充研究。</p>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>补充研究</th>
+<th class="numerical" style="text-align:right">初步建议规模</th>
+<th>主要目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="补充研究"><div>半结构化学生访谈</div></td>
+<td data-key="初步建议规模" style="text-align:right"><div>12—20人</div></td>
+<td data-key="主要目的"><div>理解科研任务与学术探索认知差异</div></td>
+</tr>
+<tr>
+<td data-key="补充研究"><div>化学教师访谈</div></td>
+<td data-key="初步建议规模" style="text-align:right"><div>3—6人</div></td>
+<td data-key="主要目的"><div>了解教师对AI应用及能力培养的判断</div></td>
+</tr>
+<tr>
+<td data-key="补充研究"><div>小规模教学实践</div></td>
+<td data-key="初步建议规模" style="text-align:right"><div>视实际课程条件确定</div></td>
+<td data-key="主要目的"><div>检验教学方案的可行性及初步效果</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>其中，我最推荐的是<strong>半结构化学生访谈</strong>。</p>
+<p>因为目前论文最大的解释困难，是不知道学生为什么在使用AI辅助实验和科研的同时，又认为自己没有使用AI进行学术探索。</p>
+<p>通过有针对性的访谈，可以补充问卷无法提供的原因解释。</p>
+<p>如开展补充研究，将提前设计访谈提纲、抽样策略、知情说明和分析方法，并按实际适用的研究伦理要求实施。</p>
+<p>这部分属于可选增强方案，不作为现阶段整篇论文重写的前置条件。</p>
+</section>
+<section id="s13"><h2><span>十三、</span>正式论文结构与字数分配</h2><p>以15,000字左右为目标，暂定以下结构。</p>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>章节</th>
+<th>主要内容</th>
+<th class="numerical" style="text-align:right">计划字数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="章节"><div>中文摘要</div></td>
+<td data-key="主要内容"><div>研究目的、方法、结果、结论</div></td>
+<td data-key="计划字数" style="text-align:right"><div>350</div></td>
+</tr>
+<tr>
+<td data-key="章节"><div>1 引言</div></td>
+<td data-key="主要内容"><div>研究背景、现实问题、研究意义</div></td>
+<td data-key="计划字数" style="text-align:right"><div>1,200</div></td>
+</tr>
+<tr>
+<td data-key="章节"><div>2 文献综述与研究问题</div></td>
+<td data-key="主要内容"><div>国内外研究、理论基础及研究缺口</div></td>
+<td data-key="计划字数" style="text-align:right"><div>2,200</div></td>
+</tr>
+<tr>
+<td data-key="章节"><div>3 研究设计与方法</div></td>
+<td data-key="主要内容"><div>样本、问卷、变量、质量控制、统计方法</div></td>
+<td data-key="计划字数" style="text-align:right"><div>2,000</div></td>
+</tr>
+<tr>
+<td data-key="章节"><div>4 研究结果</div></td>
+<td data-key="主要内容"><div>描述性统计、群体差异、交叉分析、多变量分析及开放题</div></td>
+<td data-key="计划字数" style="text-align:right"><div>4,300</div></td>
+</tr>
+<tr>
+<td data-key="章节"><div>5 讨论</div></td>
+<td data-key="主要内容"><div>核心发现、与已有研究比较、可能解释及证据边界</div></td>
+<td data-key="计划字数" style="text-align:right"><div>2,300</div></td>
+</tr>
+<tr>
+<td data-key="章节"><div>6 化学学科特色育人路径</div></td>
+<td data-key="主要内容"><div>理论支撑、教学设计与项目实践建议</div></td>
+<td data-key="计划字数" style="text-align:right"><div>1,800</div></td>
+</tr>
+<tr>
+<td data-key="章节"><div>7 结论与研究局限</div></td>
+<td data-key="主要内容"><div>主要结论、局限及未来研究</div></td>
+<td data-key="计划字数" style="text-align:right"><div>850</div></td>
+</tr>
+<tr>
+<td data-key="章节"><div><strong>合计</strong></div></td>
+<td data-key="主要内容"><div><strong>不含参考文献列表</strong></div></td>
+<td data-key="计划字数" style="text-align:right"><div><strong>15,000</strong></div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>其中，研究方法、实证结果和讨论部分合计约8,600字，占全文57%左右。</p>
+<p>这样可以确保文章有足够的实证研究内容，避免背景介绍和宏观论述占据过多篇幅。</p>
+</section>
+<section id="s14"><h2><span>十四、</span>语言与学术写作质量控制</h2><p>正式论文将按照中文学术期刊的语言习惯重新编写。</p>
+<h3>14.1 重点控制的问题</h3>
+<figure><table class="c2">
+<thead>
+<tr>
+<th>原稿容易出现的问题</th>
+<th>修改方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="原稿容易出现的问题"><div>大量使用“深度赋能”“范式跃迁”“生态重塑”等抽象表述</div></td>
+<td data-key="修改方向"><div>使用具体、可解释的教育研究术语</div></td>
+</tr>
+<tr>
+<td data-key="原稿容易出现的问题"><div>一个段落反复强调同一结论</div></td>
+<td data-key="修改方向"><div>每段集中讨论一个研究发现</div></td>
+</tr>
+<tr>
+<td data-key="原稿容易出现的问题"><div>将现象直接归因于某种机制</div></td>
+<td data-key="修改方向"><div>区分观察结果、关联和原因解释</div></td>
+</tr>
+<tr>
+<td data-key="原稿容易出现的问题"><div>大量使用“显著”“大幅”“极大”</div></td>
+<td data-key="修改方向"><div>根据统计检验及效应量决定措辞</div></td>
+</tr>
+<tr>
+<td data-key="原稿容易出现的问题"><div>将学生主观评价写成客观成效</div></td>
+<td data-key="修改方向"><div>明确使用“自评”“报告”“认为”等表述</div></td>
+</tr>
+<tr>
+<td data-key="原稿容易出现的问题"><div>文献综述逐篇罗列</div></td>
+<td data-key="修改方向"><div>按研究问题进行综合、比较与评价</div></td>
+</tr>
+<tr>
+<td data-key="原稿容易出现的问题"><div>讨论部分重复研究结果</div></td>
+<td data-key="修改方向"><div>侧重理论解释、文献对话与教育意义</div></td>
+</tr>
+<tr>
+<td data-key="原稿容易出现的问题"><div>结论超出样本范围</div></td>
+<td data-key="修改方向"><div>明确样本特征、研究条件和推广限制</div></td>
+</tr>
+</tbody>
+</table></figure>
+<h3>14.2 学术写作原则</h3>
+<ul>
+<li>语言专业、精确、克制。</li>
+<li>保持中文表达自然流畅。</li>
+<li>避免宣传性、口号性和模板化语言。</li>
+<li>统一专业名词及中英文缩写。</li>
+<li>每项重要判断均有数据或文献依据。</li>
+<li>区分研究发现、作者解释和实践建议。</li>
+<li>保持摘要、研究问题、研究结果与结论相互对应。</li>
+<li>不以增加篇幅为目的重复论证。</li>
+</ul>
+<h3>14.3 AI参与研究与写作的规范</h3>
+<p>正式工作还将保留AI辅助研究和写作的过程记录，便于作者审核及投稿披露。</p>
+<p>《大学化学》目前公开的出版伦理要求中，明确提出作者应当如实披露生成式人工智能的使用情况，包括使用工具、过程和具体作用。<a rel="noopener noreferrer" target="_blank" href="https://www.dxhx.pku.edu.cn/CN/column/item95.shtml">《大学化学》出版伦理</a></p>
+<p>因此，后续将特别注意：</p>
+<ul>
+<li>数据和分析过程可复核；</li>
+<li>引用文献真实、准确；</li>
+<li>不虚构研究过程和研究成果；</li>
+<li>署名符合实际研究贡献；</li>
+<li>保护调查对象个人信息；</li>
+<li>根据目标期刊要求提供AI使用说明。</li>
+</ul>
+</section>
+<section id="s15"><h2><span>十五、</span>正式工作的执行阶段</h2><p>建议将整个研究和写作过程划分为十个阶段。</p>
+<figure><table class="c3">
+<thead>
+<tr>
+<th>阶段</th>
+<th>工作内容</th>
+<th>阶段成果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-key="阶段"><div>第一阶段</div></td>
+<td data-key="工作内容"><div>调研目标期刊及同类已发表论文</div></td>
+<td data-key="阶段成果"><div>选刊与投稿标准分析报告</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第二阶段</div></td>
+<td data-key="工作内容"><div>系统检索国内外文献和公开数据</div></td>
+<td data-key="阶段成果"><div>文献数据库、研究证据表</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第三阶段</div></td>
+<td data-key="工作内容"><div>原始数据审查、清洗及重新编码</div></td>
+<td data-key="阶段成果"><div>清洗后数据库、变量编码手册</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第四阶段</div></td>
+<td data-key="工作内容"><div>确定研究问题、理论框架与统计方案</div></td>
+<td data-key="阶段成果"><div>正式研究设计方案</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第五阶段</div></td>
+<td data-key="工作内容"><div>重新开展统计分析及敏感性检验</div></td>
+<td data-key="阶段成果"><div>完整统计分析报告</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第六阶段</div></td>
+<td data-key="工作内容"><div>开放题编码及定性分析</div></td>
+<td data-key="阶段成果"><div>主题分类表及分析报告</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第七阶段</div></td>
+<td data-key="工作内容"><div>重新绘制学术图表</div></td>
+<td data-key="阶段成果"><div>可编辑统计图表及源文件</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第八阶段</div></td>
+<td data-key="工作内容"><div>按研究逻辑重新撰写约1.5万字论文</div></td>
+<td data-key="阶段成果"><div>第一版完整学术论文</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第九阶段</div></td>
+<td data-key="工作内容"><div>按审稿人视角开展研究质量复核</div></td>
+<td data-key="阶段成果"><div>模拟审稿意见及修改稿</div></td>
+</tr>
+<tr>
+<td data-key="阶段"><div>第十阶段</div></td>
+<td data-key="工作内容"><div>语言精修、文献核查和期刊格式适配</div></td>
+<td data-key="阶段成果"><div>正式投稿候选稿</div></td>
+</tr>
+</tbody>
+</table></figure>
+<p>其中，<strong>第四阶段将作为重要的研究设计检查节点</strong>。</p>
+<p>在正式进行新的推断性统计分析之前，先明确主要研究问题、变量定义及分析方法。已有的探索性结果也将如实保留其探索性质。</p>
+</section>
+<section id="s16"><h2><span>十六、</span>最终计划交付的文件</h2><p>正式工作完成后，建议形成一套完整、便于后续修改和投稿的研究资料。</p>
+<pre><code class="language-text">AI赋能化学教育研究论文/
+│
+├── 01_论文正文/
+│   ├── 学术论文完整版.docx
+│   ├── 目标期刊投稿版.docx
+│   ├── 匿名审稿版.docx
+│   └── 中英文摘要及关键词.docx
+│
+├── 02_研究数据/
+│   ├── 脱敏后的分析数据.xlsx
+│   ├── 变量编码手册.xlsx
+│   ├── 数据清洗记录.xlsx
+│   └── 统计分析结果.xlsx
+│
+├── 03_研究图表/
+│   ├── 正文插图/
+│   ├── 可编辑矢量图/
+│   ├── 正文统计表/
+│   └── 补充分析图表/
+│
+├── 04_参考文献/
+│   ├── 文献检索与筛选记录.xlsx
+│   ├── 文献阅读及证据对照表.xlsx
+│   ├── 参考文献核验清单.xlsx
+│   └── 参考文献数据库.bib
+│
+├── 05_分析代码/
+│   ├── 数据清洗脚本
+│   ├── 统计分析脚本
+│   ├── 学术绘图脚本
+│   └── 复现说明
+│
+└── 06_投稿辅助材料/
+    ├── 期刊对标分析报告
+    ├── 模拟审稿意见
+    ├── 论文修改记录
+    ├── 投稿信
+    └── 投稿前检查清单
+</code></pre>
+<p>这套材料将方便后续导师审阅、项目结题、投稿及审稿意见回复。</p>
+</section>
+<section id="s17"><h2><span>十七、</span>最终质量验收标准</h2><p>在认定论文达到投稿准备阶段之前，至少完成以下检查。</p>
+<ul>
+<li><span>[ ]</span> 论文题目与实际研究内容一致。</li>
+<li><span>[ ]</span> 每个研究问题都有相应的数据分析结果。</li>
+<li><span>[ ]</span> 所有关键统计数据均可从原始记录复算。</li>
+<li><span>[ ]</span> 所有百分比、样本量及统计分母准确。</li>
+<li><span>[ ]</span> 无未经验证的因果结论。</li>
+<li><span>[ ]</span> 信效度分析与问卷结构相匹配。</li>
+<li><span>[ ]</span> 样本来源、清洗规则和研究限制完整披露。</li>
+<li><span>[ ]</span> 研究图表符合目标期刊要求。</li>
+<li><span>[ ]</span> 正文引用与文后参考文献逐条对应。</li>
+<li><span>[ ]</span> 参考文献的作者、题名、年份、卷期、页码及DOI经过核验。</li>
+<li><span>[ ]</span> 教育实践方案具有明确的化学学科特色。</li>
+<li><span>[ ]</span> 区分已经实施的活动与拟开展的活动。</li>
+<li><span>[ ]</span> 全文经过学术语言和逻辑一致性检查。</li>
+<li><span>[ ]</span> 完整研究稿达到约1.5万字的目标。</li>
+<li><span>[ ]</span> 满足目标期刊的投稿格式及出版伦理要求。</li>
+</ul>
+</section>
+<section id="s18"><h2><span>十八、</span>我的最终建议</h2><p>对于这篇论文，我建议现阶段确定以下五项原则。</p>
+<p><strong>第一，采用全面重写方案。</strong> 保留研究数据、项目初衷和有价值的研究思路，重新建立论文框架。</p>
+<p><strong>第二，以化学教育类中文学术期刊为主要发表方向。</strong> 优先对标《大学化学》和《化学教育（中英文）》。</p>
+<p><strong>第三，以原始数据为研究核心。</strong> 先完成数据审查和规范统计，再根据真实研究结果确定论文的核心观点及创新贡献。</p>
+<p><strong>第四，将外部文献、公开研究数据与本项目材料有机结合。</strong> 有条件时补充学生访谈和教学实践，增强论文的解释能力及实践价值。</p>
+<p><strong>第五，以正式发表所需要的研究质量为最终标准。</strong> 约1.5万字、35—50篇参考文献及配套学术图表作为暂定工作目标，最终根据实际研究成果和目标期刊要求调整。</p>
+<p>我认为，这项研究值得认真推进。698份问卷已经提供了较好的研究起点。后续真正需要投入精力的是研究问题的凝练、原始数据的深入分析、理论与证据之间的对应关系，以及化学教育实践价值的体现。</p>
+<p>论文能否录用最终还取决于选题创新性、研究质量、期刊匹配程度及同行评审，但上述计划能够系统地提高稿件的投稿竞争力。</p>
+<p><strong>本轮仅制定研究与重写计划，并初步核对了相关期刊的公开要求。尚未启动正式文献检索、数据重新处理、统计建模、作图或论文重写，也未修改任何原始文件。</strong></p></section>
+</article>
+<footer><span>全文完</span><a href="#top">返回顶部 ↑</a></footer></main></div>
+<div class="toast" role="status"></div>
+<script>
+const one=s=>document.querySelector(s),many=s=>Array.from(document.querySelectorAll(s)),menu=one('.menu'),toc=one('nav'),sheet=one('aside'),sections=many('article section'),links=many('nav a');
+let current=-1,queued=false,timer;
+function notice(message){one('.toast').textContent=message;clearTimeout(timer);timer=setTimeout(()=>one('.toast').textContent='',2300)}
+function reveal(){const a=links[current];if(!a)return;const r=a.getBoundingClientRect(),n=toc.getBoundingClientRect();if(r.top<n.top||r.bottom>n.bottom)toc.scrollTop+=r.top-n.top-n.height/2+20}
+function update(){
+ queued=false;const value=Math.max(0,Math.min(1,window.scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)));
+ one('.progress').style.transform='scaleX('+value+')';one('.percent').textContent=Math.round(value*100)+'%';
+ let idx=0;sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<=110)idx=i});if(value>.9998)idx=17;
+ if(idx!==current){if(current>=0)links[current].removeAttribute('aria-current');links[idx].setAttribute('aria-current','location');current=idx;reveal()}
+}
+function schedule(){if(!queued){queued=true;requestAnimationFrame(update)}}
+function setOpen(open){
+ document.body.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));one('main').inert=open;one('header').inert=open;
+ if(open){reveal();one('.close').focus({preventScroll:true})}else{menu.focus({preventScroll:true})}
+}
+menu.onclick=()=>setOpen(true);one('.close').onclick=one('.shade').onclick=()=>setOpen(false);
+toc.onclick=e=>{if(document.body.classList.contains('open')&&e.target.closest('a'))setOpen(false)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('open'))setOpen(false)});
+window.addEventListener('resize',()=>{if(innerWidth>940&&document.body.classList.contains('open'))setOpen(false);schedule()});
+window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('load',update);
+function resizeText(delta){
+ const target=document.elementFromPoint(innerWidth/2,Math.min(135,innerHeight/2))?.closest('article p,article li,td,th,h3,h2,h4');
+ const before=target?.getBoundingClientRect().top;
+ const size=Math.max(15,Math.min(22,parseFloat(getComputedStyle(one('article')).fontSize)+delta));
+ document.documentElement.style.setProperty('--read',size+'px');
+ one('#less').disabled=size<=15;one('#more').disabled=size>=22;
+ if(target)window.scrollBy(0,target.getBoundingClientRect().top-before);
+ notice('正文字号 '+size);schedule()
+}
+one('#less').onclick=()=>resizeText(-1);one('#more').onclick=()=>resizeText(1);one('.print').onclick=()=>window.print();
+one('#share').onclick=async()=>{
+ const url='https://gongchenisbusy.github.io/codex-agent-intro/chem-education-plan/';
+ try{if(navigator.share){await navigator.share({title:document.title,url});return}}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(url);notice('已复制网页链接')}catch(e){window.prompt('复制链接分享',url)}
+};
+update()
+</script>
+</body></html>
